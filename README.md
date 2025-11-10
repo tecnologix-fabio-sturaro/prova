@@ -12,3 +12,7 @@ ai sistemi di controllo di versione.
 
 La spiegazione ha iniziato a comprendere anche il concetto
 di `branch`.
+
+# Capitolo 3
+
+Ulteriori esempi
