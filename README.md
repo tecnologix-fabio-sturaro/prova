@@ -6,3 +6,9 @@ Questa è l'introduzione di un nuovo libro.
 
 C'era una volta qualcuno che stava spiegando cose riguardo
 ai sistemi di controllo di versione.
+
+
+# Capitolo 2
+
+La spiegazione ha iniziato a comprendere anche il concetto
+di `branch`.
