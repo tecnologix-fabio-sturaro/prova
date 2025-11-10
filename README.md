@@ -20,4 +20,4 @@ di `branch`.
 
 # Capitolo 3
 
-Ulteriori esempi
+Ulteriori esempi: alcuni un po' poco scontati.
