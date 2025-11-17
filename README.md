@@ -37,3 +37,6 @@ Concetti ancora più avanzati e panoramica generale.
 ## Sottosezione 5.1
 
 Riflessioni sui concetti da esporre nel capitolo corrente.
+
+# Capitolo 6
+Conclusioni e sviluppi futuri.
