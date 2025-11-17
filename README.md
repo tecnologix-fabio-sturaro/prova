@@ -44,3 +44,7 @@ Conclusioni e sviluppi futuri.
 ## Sottosezione 6.1
 
 Riflessioni finali e ringraziamenti.
+
+# Capitolo 7
+
+Versioni e semantic versioning.
