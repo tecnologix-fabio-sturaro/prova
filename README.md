@@ -33,3 +33,7 @@ Motivazioni per lo sviluppo di nuove funzionalità.
 # Capitolo 5
 
 Concetti ancora più avanzati e panoramica generale.
+
+## Sottosezione 5.1
+
+Riflessioni sui concetti da esporre nel capitolo corrente.
