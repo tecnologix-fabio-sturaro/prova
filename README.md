@@ -25,3 +25,7 @@ Ulteriori esempi: alcuni un po' poco scontati.
 # Capitolo 4
 
 Nuove funzionalità e concetti avanztai.
+
+## Sottosezione 4.1
+
+Motivazioni per lo sviluppo di nuove funzionalità.
