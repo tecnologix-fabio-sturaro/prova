@@ -40,3 +40,7 @@ Riflessioni sui concetti da esporre nel capitolo corrente.
 
 # Capitolo 6
 Conclusioni e sviluppi futuri.
+
+## Sottosezione 6.1
+
+Riflessioni finali e ringraziamenti.
