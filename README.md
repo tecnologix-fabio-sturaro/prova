@@ -24,7 +24,7 @@ Ulteriori esempi: alcuni un po' poco scontati.
 
 # Capitolo 4
 
-Nuove funzionalità e concetti avanzati.
+Nuove funzionalità e concetti molto poco avanzati.
 
 ## Sottosezione 4.1
 
